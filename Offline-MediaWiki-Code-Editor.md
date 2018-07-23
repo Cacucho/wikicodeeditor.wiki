@@ -1,4 +1,4 @@
-# Welcome to Offline MediaWiki Code Editor!
+# Offline MediaWiki Code Editor
 
 ### An offline solution for Microsoft Access users to generate MediaWiki code to edit pages in Wikipedia. 
 
