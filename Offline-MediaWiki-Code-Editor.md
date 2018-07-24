@@ -8,5 +8,5 @@
 
 > Offline MediaWiki Code Editor consists of a unique collection of tools and assistants merged in a single "execute only" file in .accde Microsoft ® Access compiled format. 
 
-[Before installing](before.html)
+[Before installing](before.md)
 
