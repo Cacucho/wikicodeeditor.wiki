@@ -8,5 +8,5 @@ This application makes easier and faster the edition of articles, even if you do
 
 As it does not need to have permanent internet access, you can make use of this application anywhere and anytime. This is an advantage for those editors who have limited access to internet. But, even if this is not your case, you can take advantage of many of the assistants included in the application.
 
-[Before installing](https://github.com/Cacucho/codeditor/wiki/before.md)
+[Before installing](#https://github.com/Cacucho/codeditor/wiki/before.md)
 
