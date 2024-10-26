@@ -1,6 +1,6 @@
 _**Offline MediaWiki Code Editor**_ is a freeware offline application for those _Windows_® users who want to edit articles in Wikipedia or other projects of the Wikimedia Foundation (Wiktionary, Wikibooks, etc).
 
-It includes tools and assistants with a simple and intuitive user-friendly Graphical User Interface (GUI) which helps the user to generate much of the MediaWiki code with a minimum of effort. The edition is carried out in plain text with Unicode UTF-8 codification,
+It includes tools and assistants with a simple and intuitive user-friendly Graphical User Interface (GUI) which helps the user to generate much of the MediaWiki code with a minimum of effort. The edition is carried out in plain text with Unicode UTF-8 codification. It can be installed with up to four interface languages: English, Spanish, French and German. 
 
 The application makes easier and faster the edition of articles, even if you do not have previous knowledge of the markup rules. It helps you to prevent mistakes during the process of edition, so you can pay much more attention to the content than to sintax.
 
